@@ -1,0 +1,10 @@
+# Ignore ANY folder with "env" in its name (catches my_env, d_1_venv, etc.)
+*env*/
+*venv*/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Secret files
+.env
