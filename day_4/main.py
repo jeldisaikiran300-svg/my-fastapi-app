@@ -334,20 +334,21 @@
 #   "tags": tags
 # }
 
-from fastapi import FastAPI,Path,Query
+# from fastapi import FastAPI,Path,Query
 
-app = FastAPI()
+# app = FastAPI()
 
-@app.get("/store/{category_id}")
-def store_fuc(category_id : int = Path(
-    ge = 1
-),min_price : float = Query(
-    default = 0.0,
-    ge = 0.0
-),sort_order : str = Query(
-    alias = "sort-order",
-    default = "asc"
-),tags : list[str] = Query(
-    default = []
-)):
-    return {"category" : category_id , "min_price" :min_price , "sort-order" : sort_order , "tags" : tags}
+# @app.get("/store/{category_id}")
+# def store_fuc(category_id : int = Path(
+#     ge = 1
+# ),min_price : float = Query(
+#     default = 0.0,
+#     ge = 0.0
+# ),sort_order : str = Query(
+#     alias = "sort-order",
+#     default = "asc"
+# ),tags : list[str] = Query(
+#     default = []
+# )):
+#     return {"category" : category_id , "min_price" :min_price , "sort-order" : sort_order , "tags" : tags}
+
