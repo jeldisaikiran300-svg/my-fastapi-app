@@ -1,4 +1,2 @@
-Name,Password
-shiva,shiva123
-shiva,shiva123
-shiva,Shiva@123
+Student_ID,Name,Age,Email,Alternative Email,Password,Confirm password,Course,Fees
+c8d76e42-7a54-4a7b-a2c1-8488e0b6b553,Rahul Sharma,21,rahul.sharma@university.edu,rahul.personal@gmail.com,Secure@123,Secure@123,Data Science,95000

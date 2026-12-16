@@ -2,8 +2,15 @@ import os,csv
 
 csv_file = "std_data.csv"
 file_header = [
+    "Student_ID",
     "Name",
-    "Password"
+    "Age",
+    "Email",
+    "Alternative Email",
+    "Password",
+    "Confirm password",
+    "Course",
+    "Fees"
 ]
 
 if not os.path.exists(csv_file):
