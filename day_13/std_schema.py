@@ -43,3 +43,10 @@ class std_data(BaseModel):
                 "miss match password"
             )
         return self    
+
+class std_update(BaseModel):
+    name: str
+    phone_no: int
+    email: EmailStr
+    password: str
+    conf_pw: str        
