@@ -89,3 +89,5 @@ def deleting_data(std_id : int):
         "status": "success",
         "message": f"Student with ID {std_id} has been deleted.",
     }    
+
+    
